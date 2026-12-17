@@ -1,0 +1,30 @@
+SnapClip - recent screenshots + clipboard history (Ctrl+Shift+S)
+=================================================================
+
+1. UNZIP FIRST
+   Right-click the downloaded zip -> "Extract All..." -> Extract.
+   (Running things from inside the zip won't work.)
+
+2. INSTALL - double-click:   SnapClip-Setup.exe
+   Click Next -> Install -> Finish.
+   It puts a SnapClip icon on your Desktop and in the Start menu,
+   starts with Windows, and opens right away.
+
+   If Windows shows "Windows protected your PC":
+   click "More info" -> "Run anyway". (It appears because the app is new
+   and not signed by a big publisher, not because something is wrong.)
+
+   If Setup won't run at all, use the backup instead:
+   double-click  "Install without setup.cmd"  - it does the same thing.
+
+3. USE IT
+   Press Ctrl+Shift+S, or double-click the SnapClip icon on your Desktop.
+   See README.txt for everything it can do.
+
+WHAT'S IN THIS FOLDER
+   SnapClip-Setup.exe            the installer (recommended)
+   Install without setup.cmd     backup installer (no setup program needed)
+   Uninstall SnapClip.cmd        removes it (or use Settings -> Apps)
+   App\SnapClip.exe              the app itself - also runs without installing
+   README.txt                    full guide
+   Source\                       the source code
